@@ -1,0 +1,11 @@
+streamlit
+pandas
+sqlparse
+python-dotenv
+langchain
+langchain-google-genai
+openai
+sqlalchemy
+psycopg2-binary
+transformers
+torch
